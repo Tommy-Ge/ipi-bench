@@ -9,3 +9,4 @@ results_mock/
 results/raw/
 results/judged.csv
 .env
+results/dpo_transfer/raw/
